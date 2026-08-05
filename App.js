@@ -6,7 +6,7 @@ export default function App() {
     <View style={styles.contenedor}>
 
       <Image
-        source={{ uri: "avatar.png" }}
+        source={require('./assets/avatar.png')}
         style={styles.imagen}
       />
 
